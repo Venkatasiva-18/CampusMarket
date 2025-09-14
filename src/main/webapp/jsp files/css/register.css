@@ -1,0 +1,108 @@
+/* ============================
+   Registration Form Only
+   Scoped to .register-form class
+============================ */
+
+.register-form {
+    width: 100%;
+    max-width: 500px;
+    margin: 50px auto; /* centers form on page */
+    background: #ffffff;
+    padding: 35px 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Form Heading */
+.register-form h2 {
+    text-align: center;
+    font-size: 2rem;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+/* Fieldset & Legend */
+.register-form fieldset {
+    border: 2px solid #3498db;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.register-form legend {
+    font-weight: bold;
+    color: #3498db;
+    padding: 0 10px;
+    font-size: 1.2rem;
+}
+
+/* Labels */
+.register-form label {
+    display: block;
+    font-weight: 600;
+    color: #2c3e50;
+    margin-bottom: 5px;
+}
+
+/* Inputs */
+.register-form input {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.register-form input:focus {
+    border-color: #3498db;
+    box-shadow: 0 0 8px rgba(52, 152, 219, 0.3);
+    outline: none;
+}
+
+/* Submit Button */
+.register-form button {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(90deg, #3498db, #2980b9);
+    color: #fff;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.register-form button:hover {
+    background: linear-gradient(90deg, #2980b9, #3498db);
+    transform: scale(1.05);
+}
+
+/* Form footer links */
+.register-form .form-footer {
+    text-align: center;
+    font-size: 0.9rem;
+    margin-top: 10px;
+}
+
+.register-form .form-footer a {
+    color: #3498db;
+    text-decoration: none;
+}
+
+.register-form .form-footer a:hover {
+    color: #2980b9;
+}
+
+/* Responsive for small devices */
+@media screen and (max-width: 500px) {
+    .register-form {
+        padding: 25px 20px;
+    }
+}

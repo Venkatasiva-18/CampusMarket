@@ -1,0 +1,73 @@
+.about-container {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Section Titles */
+.about-container h2 {
+    color: #007bff;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+/* Intro Section */
+.about-intro p {
+    text-align: center;
+    font-size: 1.1em;
+    margin-bottom: 40px;
+}
+
+/* Team Section */
+.team-cards {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.team-card {
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    text-align: center;
+    padding: 20px;
+    width: 250px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.team-card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.team-card h3 {
+    margin: 10px 0 5px 0;
+}
+
+.team-card p {
+    font-size: 0.9em;
+    color: #555;
+}
+
+.team-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+/* Contact Section */
+.about-contact {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.about-contact p {
+    margin: 5px 0;
+    font-size: 1em;
+}
